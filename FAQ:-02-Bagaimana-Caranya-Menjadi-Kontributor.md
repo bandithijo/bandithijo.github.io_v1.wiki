@@ -1,1 +1,1 @@
-# Panduan Menjadi KONTRIBUTOR di BanditHijo (R)-Chive
+### Panduan Menjadi KONTRIBUTOR di BanditHijo (R)-Chive

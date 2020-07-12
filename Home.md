@@ -4,6 +4,8 @@ Selamat datang di bandithijo.github.io wiki!
 
 Coba dibaca-baca dulu yaa.
 
+### Frequently Asked Questions (FAQ)
+
 Berikut ini adalah beberapa pertanyaan yang sering diajukan dan mungkin dapat membantu teman-teman untuk memecahkan permasalahan yang sama.
 
 
